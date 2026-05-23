@@ -1,0 +1,14 @@
+[Unit]
+Description=OpenClaw thermal event trigger monitor
+Documentation=file:%h/ProcessMonitor/docs/openclaw-thermal-exec-watchdog.md
+After=default.target
+
+[Service]
+Type=simple
+Environment=OPENCLAW_PROCESS_MONITOR_INSTALL_ROOT=%h/ProcessMonitor
+ExecStart=/usr/bin/env bash %h/ProcessMonitor/scripts/openclaw-thermal-event-watch.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

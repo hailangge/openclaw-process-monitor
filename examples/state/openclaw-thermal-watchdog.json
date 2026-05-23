@@ -1,0 +1,7 @@
+{
+  "sensor_detail": "hwmon:coretemp:Package id 0 max=87.2C [hwmon:coretemp:Package id 0:87.2C]",
+  "source": "timer",
+  "temp_c": 87.2,
+  "first_seen": 1779497100,
+  "updated_at": 1779498000
+}

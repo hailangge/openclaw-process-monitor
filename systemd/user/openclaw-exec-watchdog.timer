@@ -1,0 +1,12 @@
+[Unit]
+Description=Run OpenClaw exec orphan CPU watchdog every 20 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=20min
+AccuracySec=1min
+Persistent=true
+Unit=openclaw-exec-watchdog.service
+
+[Install]
+WantedBy=timers.target

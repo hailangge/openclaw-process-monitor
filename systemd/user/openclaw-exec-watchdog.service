@@ -1,0 +1,8 @@
+[Unit]
+Description=OpenClaw exec orphan CPU watchdog
+Documentation=file:%h/ProcessMonitor/docs/openclaw-thermal-exec-watchdog.md
+
+[Service]
+Type=oneshot
+Environment=OPENCLAW_PROCESS_MONITOR_INSTALL_ROOT=%h/ProcessMonitor
+ExecStart=/usr/bin/env python3 %h/ProcessMonitor/scripts/openclaw-exec-watchdog.py

@@ -1,0 +1,12 @@
+[Unit]
+Description=Poll CPU temperature for OpenClaw exec watchdog every 15 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+AccuracySec=1min
+Persistent=true
+Unit=openclaw-thermal-watchdog.service
+
+[Install]
+WantedBy=timers.target

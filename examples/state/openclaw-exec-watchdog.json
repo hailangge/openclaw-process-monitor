@@ -1,0 +1,9 @@
+{
+  "confirm_interval": 15.0,
+  "confirm_samples": 3,
+  "min_cpu": 80.0,
+  "pids": {},
+  "risk_min_age": 600.0,
+  "thermal_trigger": true,
+  "updated_at": 1779498045
+}
